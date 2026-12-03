@@ -25,7 +25,7 @@ Validate the HTML and CSS code.
 Publish the website in Localhost.
 
 ## PROGRAM :
-```html
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -75,8 +75,7 @@ Publish the website in Localhost.
 </body>
 </html>
 
-```
-```css
+
 * {
     margin: 0;
     padding: 0;
@@ -193,8 +192,7 @@ button:hover {
         padding: 18px;
     }
 }
-```
-```javascript
+
 let expression = "";
 let justCalculated = false;
 
